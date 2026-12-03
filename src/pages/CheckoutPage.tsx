@@ -223,7 +223,7 @@ export default function CheckoutPage() {
         })),
         payment_method: 'COD',
         sub_total: total,
-        length: 10, breadth: 10, height: 10, weight: 0.5,
+        length: 10, breadth: 10, height: 10, weight: 2,
       };
       const res    = await fetch('/api/shiprocket', {
         method:  'POST',
